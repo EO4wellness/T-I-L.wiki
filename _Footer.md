@@ -1,1 +1,1 @@
-This is a custom footer on wiki 
+This is a custom footer on wiki - This is VERY MUCH a work in progress!  
