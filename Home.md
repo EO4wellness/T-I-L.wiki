@@ -4,7 +4,7 @@
 
 ## TOC
 * [FutureLearn](https://github.com/EO4wellness/T-I-L/wiki/Future-Learn) 
-* SoloLearn 
+* [SoloLearn](https://github.com/EO4wellness/T-I-L/wiki/Solo-Learn) 
 * Udacity 
 * Udemy
 
