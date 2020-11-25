@@ -1,1 +1,1 @@
-This T-I-L Wiki is VERY MUCH a work in progress! ~ This is a custom footer on wiki ~
+This T-I-L Wiki is VERY MUCH a work in progress! ~ This is a custom footer on wiki ~ You can add a custom Wiki and edit it
