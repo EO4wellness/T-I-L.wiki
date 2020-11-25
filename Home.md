@@ -5,6 +5,7 @@ Just getting started with GitHub, I saw GitHub has a "Wiki" area.  Seeing how us
 ## TOC
 
 * FutureLearn 
+* SoloLearn 
 * Udacity 
 * Udemy
 
