@@ -9,3 +9,4 @@ COURSE NAME  /  Dates of Study /  Completion Date
 
 ## Course Completions 
 November 2020 successfully Completed University of Leeds Introduction to Coding and Design 
+![EO4Wellness earned FutureLearns Intro to Coding and Design ](https://galswhocode.files.wordpress.com/2020/11/2020-nov_intro-to-code-design-eo4wellness-future-learn.png)
