@@ -1,4 +1,4 @@
-# Favorite Platform 
+# Favorite Online Learning Platform 
 Udacity is my FAVORITE online learning platform.  Why?  Let me share my thoughts . . . 
 ![Udacity-Features-website-screenshot](https://galswhocode.files.wordpress.com/2020/11/udacity.png)
 
