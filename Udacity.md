@@ -1,5 +1,11 @@
+# Favorite Platform 
 Udacity is my FAVORITE online learning platform.  Why?  Let me share my thoughts . . . 
 ![Udacity-Features-website-screenshot](https://galswhocode.files.wordpress.com/2020/11/udacity.png)
-<p>In my mind, the above screenshot of the current Udacity website pretty much sums it all up in one place!  Why waste money on earning skill sets that aren't useful!  Why not get help from mentors (and other students) when you get stuck.  Hey, let's face it, sooner or later E V E R Y O N E gets stuck!  While de-bugging and problem solving are useful tools, some times it really helps to have another student to bounce ideas off of and chat about best approaches.  Not to mention meeting others to work on future projects together.  Win-win scenario. 
 
+## It Begins 
+<p>In my mind, the above screenshot of the current Udacity website pretty much sums it all up in one place!  Why waste your money or time earning skill sets that aren't useful!  Why not get help from mentors (and other students) when you get stuck.  Hey, let's face it, sooner or later E V E R Y O N E gets stuck!  While de-bugging and problem solving are useful tools, some times it really helps to have another student to bounce ideas off of and chat about best approaches.  Not to mention meeting others to work on future projects together.  Win-win scenario. </p>
+<p>My Udacity journey began while problem solving.  I was completely frustrated at how to resolve an error message I was receiving.  I googled the error message and clicked a link to a then-unknown Udacity website.  From the google listing, I believed the website I was about to visit to be a tech blog!  LOL!  Was I in for a surprise.  Before I knew it, I'd taken several courses and long-ago solved my original problem (rather quickly I might add--much quicker than simply reading about someone else's solution to my issue--I actually learned why the problem arose and how to solve it--in that moment, and well into the future since I'm now aware of new developments I was previously blind to--but best of all I met other students with whom I'm able to bounce ideas off of and interact with which is a FABULOUS find! </p>
+
+## Learning History
 COURSE NAME  /  Dates of Study /  Completion Date 
+coming soon...
