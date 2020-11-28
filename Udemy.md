@@ -1,6 +1,7 @@
-COURSE NAME  /  Dates of Study /  Completion Date 
 
-COURSE NAME: Build Your Own Cyber Lab at Home  
-INSTRUCTOR: Kyle Slosek
-COMPLETION DATE: November 2020
+
+COURSE NAME: Build Your Own Cyber Lab at Home<br>
+INSTRUCTOR: Kyle Slosek<br>
+COMPLETION DATE: November 2020<br>
 https://www.udemy.com/share/101rG0AkMSdF5RRH4=/
+<br>
