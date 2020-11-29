@@ -10,7 +10,7 @@
 * [Udemy](https://github.com/EO4wellness/T-I-L/wiki/Udemy)
 
 ## Git verses GitHub Learning 
-* Git 
+* [Git](https://github.com/EO4wellness/T-I-L/wiki/Git) 
 * [GitHub](https://github.com/EO4wellness/T-I-L/wiki/GitHub) 
 
 
