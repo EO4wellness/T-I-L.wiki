@@ -13,3 +13,17 @@
 
 ## Markdown 
 * 
+
+## Create a Folder 
+If you are in an existing repository and you would like to create a new folder to help organize your code and/or project, then you will likely be wondering how to do it.  It seems, while searching for such "How To" information, "everybody" just know how to do it already as there aren't many tips available.  
+
+### There are 3 main methods:  
+1. Create the new Folder here in your browser's Git-Hub interface
+2. GitHub Desktop  or
+3. Command-line prompt
+
+### How To Create a Folder in your Browser's Git-Hub interface. 
+1.  Navigate to the repository you would like to create a new folder within. 
+2.  Type "**/**" within the space after the repository's name. 
+3.  Type the name of the folder you wish to create.  
+4.  Type the name of the markdown or other file you want to place within the new folder. 
