@@ -3,6 +3,9 @@
 ## The Road to Code, isn't built over night. 
 <p>Just getting started with GitHub, I saw GitHub features also include the "Wiki" feature.  Realizing this feature could be extremely helpful in large or team projects, desiring to practice such features, I began this within my [T-I-L Repository](https://github.com/EO4wellness/T-I-L) to learn more about, and practice, the Wiki use-case. This Wiki was created to play around with GitHub Wiki, gaining experience with it, and having a place to organize my studies, as well as accomplishments. The road to code, isn't built over night.</p> 
 
+## Why
+<p>**Technical Writing** In a word, I am a total word-nerd person! Love words!  Foreign words, code words, word puzzles, word games, technical writing, promotional writing, content marketing writing: you name it I love--W O R D s! In addition, I love live-long learning.  In my free time, you can be certain I'm learning something which is new-to-me, such as the ins and outs of GitHub Wiki. However, as in all learning, there is no better way to GAIN experience and expose knowledge gaps for remediation more quickly, then to put what you are learning into action. Thus the EO4Wellness T-I-L Wiki was birthed in late November, 2020.</p>
+
 ## Online Learning 
 * [FutureLearn](https://github.com/EO4wellness/T-I-L/wiki/Future-Learn) 
 * [SoloLearn](https://github.com/EO4wellness/T-I-L/wiki/Solo-Learn) 
