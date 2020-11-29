@@ -9,6 +9,11 @@
 * [Udacity](https://github.com/EO4wellness/T-I-L/wiki/Udacity) 
 * [Udemy](https://github.com/EO4wellness/T-I-L/wiki/Udemy)
 
+## Git verses GitHub Learning 
+* Git 
+* GitHub 
+
+
 ## Tools
 coming soon 
 
