@@ -1,6 +1,6 @@
 ## Getting Started
 * When it comes to getting started with GitHub there are a few resources I highly recommend.  The first is @bonn0062 article and GitHub repository known as the github_welcome_wall and its coordinating Blog article.  This is a great resource to practice the basic skills you need to start here at GitHub.  You could do it entirely on your own, but why?  [GitHub-Welcome-Wall](https://github.com/EO4wellness/github_welcome_wall)
-* Next, for a different type of experience, give GitHub Desktop a try.[Git-Hub-Desktop-Download](https://desktop.github.com/) [Git-Hub-Desktop Documentation](https://docs.github.com/en/free-pro-team@latest/desktop)
+* Next, for a different type of welcoming experience, give GitHub Desktop a try. You can download it here:[Git-Hub-Desktop-Download] and read the documentation files about using it here: (https://desktop.github.com/) [Git-Hub-Desktop Documentation](https://docs.github.com/en/free-pro-team@latest/desktop).  One of the great reasons for a newbie to use GitHut Desktop is it really assists in helping you to visualize the entire process. You will learn-by-doing file structure of the various aspects of GitHub.  This includes, but is not limited to, gaining a better distinction between clone, pull, push, and fork. 
 
 ## Common Errors 
 ![Common Errors](https://galswhocode.files.wordpress.com/2020/11/git-hub-wiki-common-errors-eo4wellness.jpg)
