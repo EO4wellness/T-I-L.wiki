@@ -27,3 +27,5 @@ If you are in an existing repository and you would like to create a new folder t
 2.  Type "**/**" within the space after the repository's name. 
 3.  Type the name of the folder you wish to create.  
 4.  Type the name of the markdown or other file you want to place within the new folder. 
+
+[one great resource for more info, and a graphic, on this topic](https://github.community/t/add-a-folder/2304)
