@@ -20,3 +20,6 @@
 ## Tools
 coming soon 
 
+## Security
+Security is such a HUGE topic--both online security (while you are browsing, surfing, and using various devices to access online locations and activities) and what you do, back-end to make it all function (or disfunction)that I'm going to make an entire section just on my learning about security topic(s). 
+
