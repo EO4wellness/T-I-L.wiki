@@ -11,6 +11,7 @@
 * [SoloLearn](https://github.com/EO4wellness/T-I-L/wiki/Solo-Learn) 
 * [Udacity](https://github.com/EO4wellness/T-I-L/wiki/Udacity) 
 * [Udemy](https://github.com/EO4wellness/T-I-L/wiki/Udemy)
+* [Events](https://github.com/EO4wellness/T-I-L/wiki/Events)
 
 ## Git verses GitHub Learning 
 * [Git](https://github.com/EO4wellness/T-I-L/wiki/Git) 
