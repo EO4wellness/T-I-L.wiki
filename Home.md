@@ -12,6 +12,7 @@
 * [Udacity](https://github.com/EO4wellness/T-I-L/wiki/Udacity) 
 * [Udemy](https://github.com/EO4wellness/T-I-L/wiki/Udemy)
 * [Events](https://github.com/EO4wellness/T-I-L/wiki/Events)
+* [Kaggle](https://www.kaggle.com/learn/overview)
 
 ## Git verses GitHub Learning 
 * [Git](https://github.com/EO4wellness/T-I-L/wiki/Git) 
