@@ -18,4 +18,9 @@ Udacity is my FAVORITE online learning platform.  Why?  Let me share my thoughts
 
 ## My Learning History
 COURSE NAME  /  Dates of Study /  Completion Date 
+
+
+Event Name / Date 
+Career Services - Brett Ellis - Oct, 2020 
+[Video](https://youtu.be/TSWuddGXkG4) - Bret Ellis - Udacity Career Services Dec, 2020
 coming soon...
