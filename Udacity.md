@@ -21,6 +21,6 @@ COURSE NAME  /  Dates of Study /  Completion Date
 
 
 Event Name / Date 
-Career Services - Brett Ellis - Oct, 2020 
-[Video](https://youtu.be/TSWuddGXkG4) - Bret Ellis - Udacity Career Services Dec, 2020
+Career Services - Brett Ellis - Oct, 2020 <br>
+[Video](https://youtu.be/TSWuddGXkG4) - Bret Ellis - Udacity Career Services Dec, 2020 <br>
 coming soon...
