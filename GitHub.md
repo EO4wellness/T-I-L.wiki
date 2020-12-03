@@ -15,7 +15,10 @@ When it comes to GitHub, coding students have an opportuntiy to use the GitHub f
 ## Read Me 
 Every GitHub repository needs an excellent ReadMe.MD.  This is where others who are interested in your code and/or project find out about it. Udacity has a course for learning just about GitHub Read Me file best practices.  You can find [the course here](https://classroom.udacity.com/courses/ud777/).
 
-## Common Errors 
+## Intimidation 
+Often, when visiting a successful project and busy existing open-source project, new people can feel intimidated.  It is a very common "new" experience.  There are a lot of smart and amazing people, after all, who are already there ahead of you working on the project and acomplishing amazing things.  So what can you do?  Start by "star"ing the project if you find it helpful and "follow" it so you will be notified of any or all updates.  You can check the list of "issues" related to the project.  This is often a great place to take your time helping some one.  Clone the project and begin by reading the Read Me file.  Are there things which are unclear to you, as a new person getting started? If so, make the changes, fix the typos and submit the updates.  Often these are the first contributions which get accepted. Now you are over the hurdle of getting started! 
+
+## Common Beginner Errors 
 ![Common Errors](https://galswhocode.files.wordpress.com/2020/11/git-hub-wiki-common-errors-eo4wellness.jpg)
 **Location 1**: It is an easy error to click on "**_New Page_**" (button in the upper right-hand; see location 1) when you intend to click on "_**Save Page**_" (button in the lower right-hand; see location 3)<br>
 **Location 2**: The delete page is on the top of the page, where as other forums may place this feature in the lower left-hand part of the user interface.<br>
