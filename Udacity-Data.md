@@ -94,7 +94,7 @@ This is such an important step!  If we want data-driven decisions, we need to kn
 ### Linear Regression 
 The solution to this particular business problem, discovering all of its questions, as well as determining the best method of discovering the answers to the question in order to make the needed business decisions we will use Linear Regression.  A [review of Linear Regression](https://www.mathplanet.com/education/algebra-1/formulating-linear-equations/writing-linear-equations-using-the-slope-intercept-form) is in order. 
 
-[Business Example Data](data-file-example.xls)
+[Business Example Data](https://github.com/EO4wellness/T-I-L/tree/main/data/linear-example-data.xlsx)
 ![Example of a skatter Plot of Business Data ](https://eo4wellness.files.wordpress.com/2020/12/example-skatter-plot-of-data.png)
 [Scatter Plot](https://www.mathsisfun.com/data/scatter-xy-plots.html) - When we have data in a table we can illustrate it, to better visualize the data, on a scatter plot. 
 
