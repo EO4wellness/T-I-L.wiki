@@ -67,5 +67,36 @@ For this second lesson, instead of sharing the notes I took, I've decided to sha
 * Non-Predictive
 * Methodology Types
 
+## Lesson 3: Business Decisions / Linear Regression 
+In this lesson, we use a specific data-set and a specific (common) business problem to illustrate all of the steps involved, in the order we make them, in order to achieve successful, data-driven, business decisions. 
+
+### Data-Driven Business Decisions:
+The first step includes spending some time to discover what questions we need to ask and find answers to, as well as determining what resources are available to us to help us solve those questions. This step is accomplished by thinking about and answering the following questions.
+1. What decisions need to be made? 
+2. What information do we need to guide the decision? 
+3. What type of analysis is needed to get the information needed to make that decision?
+
+### Selecting the Appropriate Method:
+Once we have thought through the entire process of defining our problem, we need to determine the best method we need to use to find the information we need. We accomplish this step by thinking about the following questions. 
+Step 1: Is this a data rich, or data poor problem?
+Step 2: Should we use a numeric or classification model?
+Step 3: Is our target variable continuous or time-based?
+
+### Prepare the Data 
+This is such an important step!  If we want data-driven decisions, we need to know we are using the best data we can use to arrive at those decisions.  It is so important an entire section of the course is devoted to data preparation--so for our first model, our data set is already prepared for us to use, skipping the data-prep step until we learn more about it later. 
+
+### Linear Regression 
+The solution to this particular business problem, its questions, and its method of resolving will use Linear Regression.  A review of Linear Regression is in order. 
+
+The mathematical equation used to determine the slope of a line is 
+y = mx + b
+
+Y = Target Variable -Namely this is the value we hope to find--the slope of the line. 
+X = Predictor Variable
+m = Slope of the line
+b = Y-intercept 
+
+As a reminder:  Microsoft Excel [try or buy](https://www.microsoft.com/en-us/microsoft-365/excel), [apple](https://apps.apple.com/us/app/microsoft-excel/id586683407), [PlayStore] (https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US&gl=US) and Google Sheets [online](https://docs.google.com/spreadsheets/u/)/), [app](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US&gl=US) both allow for the types of spreadsheet based analysis required in this methodology.  [Other Potential Options](https://www.androidauthority.com/best-excel-apps-spreadsheet-apps-android-1122472/)
+
 
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
