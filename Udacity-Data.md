@@ -67,7 +67,9 @@ For this second lesson, instead of sharing the notes I took, I've decided to sha
 * Non-Predictive
 * Methodology Types
 
-## Lesson 3: Business Decisions / Linear Regression 
+## Lesson 3: Course Notes: 12/4/2020
+ 
+**Business Decisions / Linear Regression** 
 In this lesson, we use a specific data-set and a specific (common) business problem to illustrate all of the steps involved, in the order we make them, in order to achieve successful, data-driven, business decisions. 
 
 ### Data-Driven Business Decisions:
@@ -86,7 +88,11 @@ Step 3: Is our target variable continuous or time-based?
 This is such an important step!  If we want data-driven decisions, we need to know we are using the best data we can use to arrive at those decisions.  It is so important an entire section of the course is devoted to data preparation--so for our first model, our data set is already prepared for us to use, skipping the data-prep step until we learn more about it later. 
 
 ### Linear Regression 
-The solution to this particular business problem, its questions, and its method of resolving will use Linear Regression.  A review of Linear Regression is in order. 
+The solution to this particular business problem, discovering all of its questions, as well as determining the best method of discovering the answers to the question in order to make the needed business decisions we will use Linear Regression.  A [review of Linear Regression](https://www.mathplanet.com/education/algebra-1/formulating-linear-equations/writing-linear-equations-using-the-slope-intercept-form) is in order. 
+
+[Business Example Data](data-file-example.xls)
+![Example of a skatter Plot of Business Data ](https://eo4wellness.files.wordpress.com/2020/12/example-skatter-plot-of-data.png)
+[Scatter Plot](https://www.mathsisfun.com/data/scatter-xy-plots.html) - When we have data in a table we can illustrate it, to better visualize the data, on a scatter plot. 
 
 The mathematical equation used to determine the slope of a line is 
 y = mx + b
