@@ -109,7 +109,18 @@ m = Slope of the line<br>
 b = Y-intercept <br>
 <br>
 ### Software / Apps
-As a reminder:  Microsoft Excel [try or buy](https://www.microsoft.com/en-us/microsoft-365/excel), [apple](https://apps.apple.com/us/app/microsoft-excel/id586683407), [PlayStore] (https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US&gl=US) and Google Sheets [online](https://docs.google.com/spreadsheets/u/)/), [app](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US&gl=US) both allow for the types of spreadsheet based analysis required in this methodology.  [Other Potential Options](https://www.androidauthority.com/best-excel-apps-spreadsheet-apps-android-1122472/)
+* Microsoft Excel: 
+[try or buy,](https://www.microsoft.com/en-us/microsoft-365/excel) 
+[apple,](https://apps.apple.com/us/app/microsoft-excel/id586683407) 
+[PlayStore](https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US&gl=US)
+* Google Sheets: 
+[online,](https://docs.google.com/spreadsheets/u/)/)
+[app](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US&gl=US)
+* both of the above software solutions allow for the types of spreadsheet based analysis required in this methodology per the course instructions.  
+* [Other Potential Options](https://www.androidauthority.com/best-excel-apps-spreadsheet-apps-android-1122472/)
+* LibreOffice Cal (it is what I have installed and so therefore I'm going to use it for this course work unless I need to install / use another software version) 
+* SLACK Wisdom: if the example does not open, update your software. 
+* Internationalization: French German (slack classmates) 
 
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
