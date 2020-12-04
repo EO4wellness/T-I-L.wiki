@@ -134,6 +134,7 @@ b = Y-intercept <br>
     8. Double Check your slope calculation function.  It should be in the format of `=SLOPE(B2:B301,C2:C301)`  If it is in the correct format click the green arrow to accept the formula.  
     9.  Click out of the F1 cell to view the calculation's result.  The information now contained in F1 is the slope of this data. 
     10. In this case, because our X and Y axis are respectively representing "Average Number of Tickets (help desk)" and "Number of Employees (working help desk)" the slope we've just calculated in the above steps, we learn that for every additional employee, the average number of help-desk tickets successfully completed each day increases by 0.126.
+* Now we need to calculate the intercept. To do so, we will follow these steps, as outlined below. 
 
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
