@@ -23,4 +23,6 @@ COURSE NAME  /  Dates of Study /  Completion Date
 Event Name / Date <br>
 Career Services - Brett Ellis - Oct, 2020 <br>
 [Video](https://youtu.be/TSWuddGXkG4) - Bret Ellis - Udacity Career Services Dec, 2020 <br>
+Nutanix Scholarship - Hybrid Cloud Nanodegree (ongoing)
+[Bertlesmann Data Track Scholarship- Dec, 2020](https://github.com/EO4wellness/T-I-L/wiki/Udacity-Data) 
 coming soon...
