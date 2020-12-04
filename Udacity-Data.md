@@ -66,3 +66,6 @@ For this second lesson, instead of sharing the notes I took, I've decided to sha
 * A/B Testing 
 * Non-Predictive
 * Methodology Types
+
+
+[Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
