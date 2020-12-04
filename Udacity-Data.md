@@ -122,5 +122,17 @@ b = Y-intercept <br>
 * SLACK Wisdom: if the example does not open, update your software. 
 * Internationalization: French German (slack classmates) 
 
+### Calculations in Spreadsheet Software 
+* To Calculate the Slope of a Line, use the "=slope(" function. If you are using the example data set, given above, the steps you would take to do so include: 
+    1. First download the example file and open it. 
+    2. Select "save as" and rename it.  The original file is READ ONLY so you will not be able to edit it, until you save a new copy and rename it. 
+    3.  Now, LOOK at the spreadsheet data. Notice the first blank column is "Column F". 
+    4.  Place your cursor in Column F Row 1. This cell should be empty.  We are going to use it to write our slope function. 
+    5. Type `=slope(` 
+    6. Now select everything under "Average Number of Tickets" in Column B beginning from the top of the available data cell (B2), holding down the SHIFT key, and continuing selecting through until the bottom of the data in this column (cell B 301). 
+    7. Now select every cell under "Number of Employees" of  Column C, beginning from the top of the data (cell C2)through to the bottom of the column's data ending in cell C301.
+    8. Double Check your slope calculation function.  It should be in the format of `=SLOPE(B2:B301,C2:C301)`  If it is in the correct format click the green arrow to accept the formula.  
+    9.  Click out of the F1 cell to view the calculation's result.  The information now contained in F1 is the slope of this data. 
+
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
