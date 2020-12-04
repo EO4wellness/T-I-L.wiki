@@ -1,5 +1,5 @@
 ![Bertlesmann 2020 Scholarship Data Track](https://galswhocode.files.wordpress.com/2020/12/data-track-2020.jpg) <br>
-Received some amazing news December 1, 2020! I am so excited.  Last year I was a Bertlesmann tech scholarship recipient in the AI track.  I learned so much and gained the confidence to begin learning a wider variety of tech skills.  <br>
+Received some amazing news December 1, 2020! I am so excited.  Last year I was a Bertlesmann tech scholarship recipient in the AI track.  I learned so much and gained the confidence to begin learning a wider variety of tech skills. It was one of the best experiences, educationally speaking, I have ever had!  You can find out [more about the opportunity and signup for yourself for the next scholarship opportunities](https://www.udacity.com/bertelsmann-tech-scholarships), as they are offered. <br>
 
 `Congratulations! We’re very happy to offer you a seat in the Technology Scholarship Program powered by Bertelsmann. We received applications from many talented and motivated candidates, and yours truly stood out.  Don’t forget to share your good news with your network by posting your scholarship badge and posting it to your favorite social networks with the hashtags #50000Chances #UdacityTechScholars #PoweredByBertelsmann. `
 
