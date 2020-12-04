@@ -4,12 +4,13 @@ Received some amazing news December 1, 2020! I am so excited.  Last year I was a
 
 `Congratulations! We’re very happy to offer you a seat in the Technology Scholarship Program powered by Bertelsmann. We received applications from many talented and motivated candidates, and yours truly stood out.  Don’t forget to share your good news with your network by posting your scholarship badge and posting it to your favorite social networks with the hashtags #50000Chances #UdacityTechScholars #PoweredByBertelsmann. `
 
-## Syllabus
+## Syllabus Plan 
 Today, I got started and completed all but one lesson in the course.  Here is the syllabus. <br>
 ![Course Syllabus](https://galswhocode.files.wordpress.com/2020/12/program-syllabus.png)<br>
 
 To start with, there is a survey--so you can get the most out of the course.  I took the survey and followed all of the links, bookmarking them to be able to go back and refer to them later, as well as saving any of the links/data I will need.  I set up my study schedule, saved it to my calendar, and set up notification reminders.  Here is the tip Udacity gives to be successful.  I would like to complete this challenge, and if offered Phase 2, the associated nanodegree, so I am following these guidelines exactly.  <br>
 ![Scholarship Success](https://galswhocode.files.wordpress.com/2020/12/best-advice.png)<br>
+
 
 ## Lesson 1 Course Notes: 12/3/2020
 Really enjoyed this lesson. In this lesson, The Analytical Problem, we learned about the Problem Solving Framework and its six steps which help us define the problem to be analyzed using the Predictive Mythology Map.<br>
@@ -34,6 +35,7 @@ I especially like the instructor's take on what to do once the correct analysis 
 * Make sure your analysis supports the decisions that need to be made
 * Ultimately--it often helps to TELL a story.
 <br>
+
 
 ## Lesson 2 Course Notes: 12/3/2020
 For this second lesson, instead of sharing the notes I took, I've decided to share a list of glossary terms from this lesson.  While I also took notes, I made this list so I can quiz myself and practice use-case scenarios for each of these terms to verify my learning and understanding as I go. The instructor for this course, works for Alteryx.  I noticed Alteryx also has [use-case](https://community.alteryx.com/t5/Alteryx-Use-Cases/tkb-p/use-cases) scenarios available on their website, lots of training and other materials, as well as an active and an interactive community.<br>
@@ -69,8 +71,8 @@ For this second lesson, instead of sharing the notes I took, I've decided to sha
 * Non-Predictive
 * Methodology Types
 
+
 ## Lesson 3: Course Notes: 12/4/2020
- 
 **Business Decisions / Linear Regression** 
 In this lesson, we use a specific data-set and a specific (common) business problem to illustrate all of the steps involved, in the order we make them, in order to achieve successful, data-driven, business decisions. 
 
