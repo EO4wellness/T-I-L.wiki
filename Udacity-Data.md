@@ -100,14 +100,14 @@ The solution to this particular business problem, discovering all of its questio
 [Scatter Plot](https://www.mathsisfun.com/data/scatter-xy-plots.html) - When we have data in a table we can illustrate it, to better visualize the data, on a scatter plot. 
 
 ### Math(s) Review - basic linear algebra 
-The mathematical equation used to determine the slope of a line is 
+The mathematical equation used to determine the slope of a line is <br>
 y = mx + b
-
-Y = Target Variable -Namely this is the value we hope to find--the slope of the line. 
-X = Predictor Variable
-m = Slope of the line
-b = Y-intercept 
-
+<br>
+Y = Target Variable -Namely this is the value we hope to find--the slope of the line. <br>
+X = Predictor Variable<br>
+m = Slope of the line<br>
+b = Y-intercept <br>
+<br>
 ### Software / Apps
 As a reminder:  Microsoft Excel [try or buy](https://www.microsoft.com/en-us/microsoft-365/excel), [apple](https://apps.apple.com/us/app/microsoft-excel/id586683407), [PlayStore] (https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US&gl=US) and Google Sheets [online](https://docs.google.com/spreadsheets/u/)/), [app](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US&gl=US) both allow for the types of spreadsheet based analysis required in this methodology.  [Other Potential Options](https://www.androidauthority.com/best-excel-apps-spreadsheet-apps-android-1122472/)
 
