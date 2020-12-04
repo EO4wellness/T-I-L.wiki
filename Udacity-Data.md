@@ -103,8 +103,8 @@ The solution to this particular business problem, discovering all of its questio
 The mathematical equation used to determine the slope of a line is <br>
 y = mx + b
 <br>
-Y = Target Variable -Namely this is the value we hope to find--the slope of the line. <br>
-X = Predictor Variable<br>
+Y = **Target Variable** -Namely this is the value we hope to find--the slope of the line.  This is also known by another name: **Dependent Variable.** <br>
+X = **Predictor Variable** -Namely this is what we use to try to predict the target/dependent variable. This variable is also known by it other name: Independent Variable.<br>
 m = Slope of the line<br>
 b = Y-intercept <br>
 <br>
