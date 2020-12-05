@@ -155,7 +155,7 @@ The Validation steps seeks to answer the question: "Is the linear equation, we'v
 ## Correlation
 <br> 
 ## Coefficient of Determination (A.K.A. R-Squared)
-
+https://classroom.udacity.com/nanodegrees/nd008t-1/parts/d84be536-9d4b-468f-af0b-9bd41fe40e07/modules/e305c26c-32a8-4470-b1fe-fa8d9847291c/lessons/576552b9-a1b4-45be-9428-572331a4e186/concepts/dc61b11a-df8c-4a10-af6f-94838ea95e57
 <br>
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
