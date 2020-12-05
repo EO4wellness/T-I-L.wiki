@@ -135,16 +135,18 @@ b = Y-intercept <br>
     9.  Click out of the F1 cell to view the calculation's result.  The information now contained in F1 is the slope of this data. 
     10. In this case, because our X and Y axis are respectively representing "Average Number of Tickets (help desk)" and "Number of Employees (working help desk)" the slope we've just calculated in the above steps, we learn that for every additional employee, the average number of help-desk tickets successfully completed each day increases by 0.126.
 <br>
-* To Calculate the Y Intercept of a Line, use the "=intercept(" function. If you are using the example data set, given above, the steps you would take to do so include: 
-    1. This tutorial assumes the example data set, given above, is still open as you've just completed the steps outline above to calculate the slope of the line. If you are following these steps without doing the steps above--adjust according. 
-    2. Place your cursor in Column F Row 2. This cell should be empty.  We are going to use it to write our intercept function and obtain the calculation's results. 
-    3. Type `=intercept(` 
-    4. Now select everything under "Average Number of Tickets" in Column B beginning from the top of the available data cell (B2), holding down the SHIFT key, and continuing selecting through until the bottom of the data in this column (cell B 301). 
-    5. Next select every cell under "Number of Employees" of  Column C, beginning from the top of the data (cell C2)through to the bottom of the column's data ending in cell C301.
-    6. Double Check your intercept calculation function.  It should be in the format of `=INTERCEPT(B2:B301,C2:C301)`  If it is in the correct format click the green arrow to accept the formula.  
-    7.  Click out of the F2 cell to view the calculation's result.  The information now contained in cell F2 is the intercept value. 
-    8. In this case, we now know the information we need to calculate our line.  Y=SLOPE+INTERCEPT.  So in our example data set given, Y=0.126+(-8.519) or Y=(-8.393).  
-    9. NOTE: We can use the 'SUM' function in our spreadsheet to calculate this for us:  1) Simply highlight cell F1 and F2. To recall cell F1 contains our line's slope, whereas cell F2 contains our line's intercept. 2. Next, with cell F1 and F2 selected, click or tap on the SUM icon. Visually, the SUM icon is the Greek letter Σ sigma. When you do so, the function `=SUM(F1,F2)` is entered into cell F3 and the total sum of F1+F2=F3. Therefore cell F3 now contains the sum of F1 and F2. 
 
+* To Calculate the Y Intercept of a Line, use the "=intercept(" function. If you are using the example data set, given above, the steps you would take to do so include:
+    1. This tutorial assumes the example data set, given above, is still open as you've just completed the steps outline above to calculate the slope of the line. If you are following these steps without doing the steps above--adjust according.
+    2. Place your cursor in Column F Row 2. This cell should be empty.  We are going to use it to write our intercept function and obtain the calculation's results.
+    3. Type `=intercept(`
+    4. Now select everything under "Average Number of Tickets" in Column B beginning from the top of the available data cell (B2), holding down the SHIFT key, and continuing selecting through until the bottom of the data in this column (cell B 301).
+    5. Next select every cell under "Number of Employees" of  Column C, beginning from the top of the data (cell C2)through to the bottom of the column's data ending in cell C301.
+    6. Double Check your intercept calculation function.  It should be in the format of `=INTERCEPT(B2:B301,C2:C301)`  If it is in the correct format click the green arrow to accept the formula.
+    7. Click out of the F2 cell to view the calculation's result.  The information now contained in cell F2 is the intercept value.
+    8. In this case, we now know the information we need to calculate our line.  Y=SLOPE+INTERCEPT.  So in our example data set given, Y=0.126+(-8.519) or Y=(-8.393).
+    9. NOTE: We can use the 'SUM' function in our spreadsheet to calculate this for us:  1) Simply highlight cell F1 and F2. To recall cell F1 contains our line's slope, whereas cell F2 contains our line's intercept. 2. Next, with cell F1 and F2 selected, click or tap on the SUM icon. Visually, the SUM icon is the Greek letter Σ sigma. When you do so, the function `=SUM(F1,F2)` is entered into cell F3 and the total sum of F1+F2=F3. Therefore cell F3 now contains the sum of F1 and F2. 
+<br>
+<br>
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
