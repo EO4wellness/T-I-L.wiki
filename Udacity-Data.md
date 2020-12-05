@@ -111,10 +111,10 @@ b = Y-intercept <br>
 ### Software / Apps
 * Microsoft Excel: 
 [try or buy,](https://www.microsoft.com/en-us/microsoft-365/excel) 
-[apple,](https://apps.apple.com/us/app/microsoft-excel/id586683407) 
+[apple](https://apps.apple.com/us/app/microsoft-excel/id586683407) 
 [PlayStore](https://play.google.com/store/apps/details?id=com.microsoft.office.excel&hl=en_US&gl=US)
 * Google Sheets: 
-[online,](https://docs.google.com/spreadsheets/u/)/)
+[online](https://docs.google.com/spreadsheets/u/))
 [app](https://play.google.com/store/apps/details?id=com.google.android.apps.docs.editors.sheets&hl=en_US&gl=US)
 * both of the above software solutions allow for the types of spreadsheet based analysis required in this methodology per the course instructions.  
 * [Other Potential Options](https://www.androidauthority.com/best-excel-apps-spreadsheet-apps-android-1122472/)
@@ -123,7 +123,7 @@ b = Y-intercept <br>
 * Internationalization: French German (slack classmates) 
 
 ### Calculations in Spreadsheet Software 
-* To Calculate the Slope of a Line, use the "=slope(" function. If you are using the example data set, given above, the steps you would take to do so include: 
+* To Calculate the Slope of a Line, use the '=slope(' function. If you are using the example data set, given above, the steps you would take to do so include: 
      1. First download the example file and open it. 
      2. Select "save as" and rename it.  The original file is READ ONLY so you will not be able to edit it, until you save a new copy and rename it. 
      3.  Now, LOOK at the spreadsheet data. Notice the first blank column is "Column F". 
