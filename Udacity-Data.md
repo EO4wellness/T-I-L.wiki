@@ -147,6 +147,15 @@ b = Y-intercept <br>
     8. In this case, we now know the information we need to calculate our line.  Y=SLOPE+INTERCEPT.  So in our example data set given, Y=0.126+(-8.519) or Y=(-8.393).
     9. NOTE: We can use the 'SUM' function in our spreadsheet to calculate this for us:  1) Simply highlight cell F1 and F2. To recall cell F1 contains our line's slope, whereas cell F2 contains our line's intercept. 2. Next, with cell F1 and F2 selected, click or tap on the SUM icon. Visually, the SUM icon is the Greek letter Σ sigma. When you do so, the function `=SUM(F1,F2)` is entered into cell F3 and the total sum of F1+F2=F3. Therefore cell F3 now contains the sum of F1 and F2. 
 <br>
+## Model Validation
+The Problem Solving Framework we are using, teaches us now that we've completed our analysis and linear regression model, we need to validate our results. 
+<br>
+## Validation
+The Validation steps seeks to answer the question: "Is the linear equation, we've just calculated, a good fit of our data?" To do this, we use the `CORRELL` function.  This function is in the format of `CORRELL(data_y, data_x)` The Correll function gives us the correlation coefficient. The correlation coefficient is also known as "R Variable." The range of R is from (-1) to 1. The closer R is to PLUS or MINUS 1, the better correlation between X and Y. Suggested digging deeper study: [Correlation Coefficients.](https://www.mathsisfun.com/data/correlation.html) 
+## Correlation
+<br> 
+## Coefficient of Determination (A.K.A. R-Squared)
+
 <br>
 **FURTHER RESOURCES: **
 [Alteryx Adapt Program](https://www.alteryx.com/why-alteryx/alteryx-for-good/adapt-program)
