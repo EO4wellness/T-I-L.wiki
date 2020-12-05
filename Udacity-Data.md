@@ -89,7 +89,7 @@ Step 2: Should we use a numeric or classification model?
 Step 3: Is our target variable continuous or time-based?
 
 ### Prepare the Data 
-This is such an important step!  If we want data-driven decisions, we need to know we are using the best data we can use to arrive at those decisions.  It is so important an entire section of the course is devoted to data preparation--so for our first model, our data set is already prepared for us to use, skipping the data-prep step until we learn more about it later. 
+This is such an important step! If we want data-driven decisions, we need to know we are using the best data we can use to arrive at those decisions. It is so important an entire section of the course is devoted to data preparation--so for our first model, our data set is already prepared for us to use, skipping the data-prep step until we learn more about it later. 
 
 ### Linear Regression 
 The solution to this particular business problem, discovering all of its questions, as well as determining the best method of discovering the answers to the question in order to make the needed business decisions we will use Linear Regression.  A [review of Linear Regression](https://www.mathplanet.com/education/algebra-1/formulating-linear-equations/writing-linear-equations-using-the-slope-intercept-form) is in order. 
@@ -100,7 +100,7 @@ The solution to this particular business problem, discovering all of its questio
 [Scatter Plot](https://www.mathsisfun.com/data/scatter-xy-plots.html) - When we have data in a table we can illustrate it, to better visualize the data, on a scatter plot. 
 
 ### Math(s) Review - basic linear algebra 
-The mathematical equation used to determine the slope of a line is <br>
+The mathematical equation used to determine the slope of a line is<br>
 y = mx + b
 <br>
 Y = **Target Variable** -Namely this is the value we hope to find--the slope of the line.  This is also known by another name: **Dependent Variable.** <br>
@@ -123,7 +123,7 @@ b = Y-intercept <br>
 * Internationalization: French German (slack classmates) 
 
 ### Calculations in Spreadsheet Software 
-* To Calculate the Slope of a Line, use the '=slope(' function. If you are using the example data set, given above, the steps you would take to do so include: 
+* To Calculate the Slope of a Line, use the `=slope(` function. If you are using the example data set, given above, the steps you would take to do so include: 
      1. First download the example file and open it. 
      2. Select "save as" and rename it.  The original file is READ ONLY so you will not be able to edit it, until you save a new copy and rename it. 
      3.  Now, LOOK at the spreadsheet data. Notice the first blank column is "Column F". 
