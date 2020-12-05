@@ -136,7 +136,7 @@ b = Y-intercept <br>
     10. In this case, because our X and Y axis are respectively representing "Average Number of Tickets (help desk)" and "Number of Employees (working help desk)" the slope we've just calculated in the above steps, we learn that for every additional employee, the average number of help-desk tickets successfully completed each day increases by 0.126.
 <br>
 
-* To Calculate the Y Intercept of a Line, use the "=intercept(" function. If you are using the example data set, given above, the steps you would take to do so include:
+* To Calculate the Y Intercept of a Line, use the `=intercept(` function. If you are using the example data set, given above, the steps you would take to do so include:
     1. This tutorial assumes the example data set, given above, is still open as you've just completed the steps outline above to calculate the slope of the line. If you are following these steps without doing the steps above--adjust according.
     2. Place your cursor in Column F Row 2. This cell should be empty.  We are going to use it to write our intercept function and obtain the calculation's results.
     3. Type `=intercept(`
