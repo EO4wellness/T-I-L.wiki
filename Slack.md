@@ -1,0 +1,1 @@
+https://slack.com/intl/en-gb/help/articles/204145658-Create-a-snippet
