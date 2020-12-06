@@ -11,7 +11,7 @@ Udacity is my FAVORITE online learning platform.  Why?  Let me share my thoughts
 [Sign Up](https://auth.udacity.com/sign-up?next=https://classroom.udacity.com) They have handy "login" or "signup" with Google or Facebook account(s) as well.<br> 
 [Scholarship Opportunities](https://www.udacity.com/scholarships) Can we talk about this?  These are REAL ongoing opportunities, helping real people with totally free-to-you, no catch, scholarships! I've been the recipient of two and learned so much in the process.  Fabulous!<br>
 [Blog](https://blog.udacity.com/) It is helpful and has LOTs of great tips!<br>
-[Career Resource Center](https://career-resource-center.udacity.com/) There are more of these fabulous services, too, for nanodegree participants.<br>
+[Career Resource Center](https://career-resource-center.udacity.com/) There are more of these fabulous services, too, for nanodegree participants. [Logged In Link](https://classroom.udacity.com/career/main)<br>
 [Employment Opportunities](https://www.udacity.com/jobs#content?location=all)<br>
 [Contact Info](https://www.udacity.com/contact)<br>
 
