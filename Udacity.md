@@ -25,4 +25,5 @@ Career Services - Brett Ellis - Oct, 2020 <br>
 [Video](https://youtu.be/TSWuddGXkG4) - Bret Ellis - Udacity Career Services Dec, 2020 <br>
 Nutanix Scholarship - Hybrid Cloud Nanodegree (ongoing)<br>
 [Bertlesmann Data Track Scholarship- Dec, 2020](https://github.com/EO4wellness/T-I-L/wiki/Udacity-Data) 
+https://udacity.zendesk.com/hc/en-us/sections/360011461011-Bertelsmann-Technology-Scholarships-2020-21
 coming soon...
