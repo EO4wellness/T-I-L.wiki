@@ -1,7 +1,7 @@
 # The Basics - Getting Started
-"Data is the new Bacon"
-[What is Data Visualization?](https://lnkd.in/eMgaCMw)
-
+"Data is the new Bacon"<br>
+[What is Data Visualization?](https://lnkd.in/eMgaCMw)<br>
+<br>
 # Picking the best type of chart(s) for your data.
-[Best Chart to Use (How to Pick) Part 1](https://lnkd.in/eJnS-XN)
-[Best Chart to Use (How to Pick) Part 2](https://lnkd.in/eDKYGrF)
+[Best Chart to Use (How to Pick) Part 1](https://lnkd.in/eJnS-XN)<br>
+[Best Chart to Use (How to Pick) Part 2](https://lnkd.in/eDKYGrF)<br>
