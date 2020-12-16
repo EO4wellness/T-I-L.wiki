@@ -22,6 +22,7 @@
 ## Tools
 [Alteryx](https://github.com/EO4wellness/T-I-L/wiki/Udacity-Data-Alteryx)<br>
 [Comet.ML](https://github.com/EO4wellness/T-I-L/wiki/Tools-Comet.ML)<br>
+[InDesign](https://github.com/EO4wellness/T-I-L/wiki/Tools-InDesign.ML)<br>
 more coming soon 
 
 ## Security
