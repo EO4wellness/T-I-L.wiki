@@ -7,7 +7,7 @@
 
 ## Word Fence: 
 
-###Attended: https://youtu.be/mbyfP3Osty4 
+### Attended: https://youtu.be/mbyfP3Osty4 
               * Today: 2021-01-05
               * WP-Scan is a tool for WP to discover what plugins are being used at a site.
               * proof of concept in vulnerabilities: a way to duplicate the vulnerability 
